@@ -1,6 +1,8 @@
 {
   "name": "choice-images",
-  "icon": "icon.png",
+  "icon": "icon.svg",
+  "iconColor": 1,
+  "iconSource": "icons8:forma-regular-filled/xmatNd4uqgkN",
   "description": "Choose between pictures by eye: when a question asks to pick one, the pictures show right in the answer options. Many come as a grid with checkboxes, tick as many as you like. A click opens a picture large, with zoom.",
   "why": "No need to open files by links to see what you are choosing",
   "i18n": {
@@ -9,7 +11,7 @@
       "why": "Не нужно открывать файлы по ссылкам, чтобы увидеть, что выбираете"
     }
   },
-  "version": "0.3.3",
+  "version": "0.3.4",
   "hub": "^1.10",
   "web": "main.js"
 }
